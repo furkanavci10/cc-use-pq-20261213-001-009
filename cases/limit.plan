@@ -1,0 +1,7 @@
+brick 128 1 0.03 0 10 100 85 2 240
+initial 13 0 0
+period 0 3 10 0 0
+period 3 5 20 6000 1
+period 5 15 15 90 -1
+ticket cold L 0 15 0 10 240 10
+ticket other R 0 14 1 3 90 12

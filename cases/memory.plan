@@ -1,0 +1,8 @@
+brick 256 12 0.015 0.04 10 136 114 4 400
+initial 96 14 -7
+period 0 120 20 300 1
+period 120 240 22 180 -1
+period 240 360 18 0 0
+ticket east L 0 330 0 650 160 70
+ticket west R 15 360 1 520 180 65
+ticket tail L 60 360 2 150 110 90

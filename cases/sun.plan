@@ -1,0 +1,11 @@
+# N C D loss floor ceiling reset hold pump
+brick 64 8 0.035 0.07 15 100 93 3 240
+initial 83 6 2
+period 0 10 22 600 0.9
+period 10 25 20 0 0
+period 25 40 25 360 -0.7
+period 40 60 21 0 0
+ticket press L 0 20 1 36 180 83
+ticket dryer R 1 42 2 68 210 78
+ticket wash L 8 60 3 70 180 52
+ticket trim R 32 57 1 22 120 88
